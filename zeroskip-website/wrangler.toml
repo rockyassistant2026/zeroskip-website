@@ -1,24 +1,8 @@
 name = "zeroskip-website"
 type = "javascript"
-account_id = ""
-workers_dev = true
-route = ""
-zone_id = ""
 
 [env.production]
-route = ""
-zone_id = ""
-
-[build]
-cwd = ""
-command = "npm run build"
-watch_paths = []
-
-[build.upload]
-format = "modules"
-main = ""
-
-[[build.upload.rules]]
-type = "CompiledContentType"
-globs = ["**/*.wasm"]
-fallthrough = true
+name = "zeroskip-website-prod"
+routes = [
+  { pattern = "zeroskip.app/*", zone_name = "zeroskip.app" }
+]

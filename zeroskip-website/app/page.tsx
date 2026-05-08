@@ -1,19 +1,19 @@
-import { HeroSection } from '@/components/sections/HeroSection'
-import { HowItWorks } from '@/components/sections/HowItWorks'
-import { SocialProof } from '@/components/sections/SocialProof'
-import { CTASection } from '@/components/sections/CTASection'
-import { FAQSection } from '@/components/sections/FAQSection'
-import { Footer } from '@/components/layout/Footer'
+import { HeroSectionV2 } from '@/components/sections/HeroSectionV2'
+import { HowItWorksV2 } from '@/components/sections/HowItWorksV2'
+import { SocialProofV2 } from '@/components/sections/SocialProofV2'
+import { CTASectionV2 } from '@/components/sections/CTASectionV2'
+import { FAQSectionV2 } from '@/components/sections/FAQSectionV2'
+import { FooterV2 } from '@/components/layout/FooterV2'
 
 export default function Home() {
   return (
     <main className="overflow-hidden">
-      <HeroSection />
-      <HowItWorks />
-      <SocialProof />
-      <CTASection />
-      <FAQSection />
-      <Footer />
+      <HeroSectionV2 />
+      <HowItWorksV2 />
+      <SocialProofV2 />
+      <CTASectionV2 />
+      <FAQSectionV2 />
+      <FooterV2 />
     </main>
   )
 }
